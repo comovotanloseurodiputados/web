@@ -1,0 +1,47 @@
+name: Actualizar la web
+on:
+  schedule:
+    - cron: "17 6 * * 1,4"   # lunes y jueves, 6:17 UTC (7:17 u 8:17 en España)
+  workflow_dispatch: {}      # botón «Run workflow» para lanzarlo a mano
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: actualizacion/requirements.txt
+      - name: Instalar
+        run: pip install -r actualizacion/requirements.txt
+      - name: Comprobar altas, bajas y cambios de grupo
+        run: python3 actualizacion/vigilar.py
+      - name: Actualizar votaciones, cifras y cargos
+        run: python3 actualizacion/actualizar.py
+      - name: Guardar y publicar
+        run: |
+          git config user.name "actualizacion-automatica"
+          git config user.email "comovotanloseurodiputados@gmail.com"
+          git add -A
+          git reset -q aviso.md 2>/dev/null || true
+          git commit -q -m "Actualización $(date +%F)" && git push || echo "Sin cambios que guardar"
+      - name: Avisar si hay algo que revisar
+        if: hashFiles('aviso.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Revisar: cambios en los eurodiputados ($(date +%d/%m/%Y))" --body-file aviso.md
+      - name: Avisar si ha fallado
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "La actualización automática ha fallado ($(date +%d/%m/%Y))" \
+            --body "No se ha cambiado nada en la web. Detalles: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

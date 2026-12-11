@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cómo vota el Parlamento Europeo</title>
+<meta name="description" content="Todas las votaciones de textos completos del Parlamento Europeo desde 1979, con el voto de cada eurodiputado de todos los países.">
+<link rel="icon" href="img/icono.png">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/todos.css">
+</head>
+<body>
+<header class="sitio"><div class="band0"><div class="nav">
+
+<a class="marca" href="#"><b data-en="How the European Parliament votes">Cómo vota el Parlamento Europeo</b></a>
+<div class="idi" role="group" aria-label="Idioma / Language"><button data-l="es" lang="es" aria-pressed="true">ES</button><button data-l="en" lang="en" aria-pressed="false">EN</button></div>
+</div></div></header>
+<main>
+<div class="hero"><div class="in">
+<h1 data-en="Every vote, every seat">Cada votación, escaño a escaño</h1>
+<p data-en="Votes on whole texts in the European Parliament since 1979, with how each MEP from every country voted. Pick a term and a vote: each dot in the chamber is one MEP.">Las votaciones de textos completos del Parlamento Europeo desde 1979, con el voto de cada eurodiputado de todos los países. Elige una legislatura y una votación: cada punto del hemiciclo es un eurodiputado.</p>
+</div></div>
+<section class="band sala"><div class="in">
+<nav class="leg" id="leg" aria-label="Legislatura" data-en-at="aria-label|Term"></nav>
+<div class="bus"><label for="q" data-en="Find a vote">Buscar una votación</label><div><input id="q" type="search" autocomplete="off" placeholder="Por ejemplo, Ucrania o pesca" data-en-at="placeholder|For example, Ukraine or fisheries"></div></div>
+<p class="sub" id="cuenta" aria-live="polite"></p>
+<div class="lista" id="lista"></div><button class="bot" id="mas" data-en="Show more">Mostrar más</button>
+</div></section>
+<section class="band" id="sel"><div class="in">
+<div id="voto"></div>
+<div class="mandos">
+<div class="vista" role="group" aria-label="Color" data-en-at="aria-label|Colour"><button id="c-voto" aria-pressed="true" data-en="Vote">Voto</button><button id="c-grupo" aria-pressed="false" data-en="Group">Grupo</button></div>
+<label class="pais"><span data-en="Highlight a country">Destacar un país</span><select id="pais"></select></label>
+</div>
+<div class="lienzo"><svg id="hemi" role="img"></svg></div>
+<p class="info" id="info" aria-live="polite"></p>
+<div class="ley" id="ley"></div>
+<div class="tablas"><div><h2 data-en="By group">Por grupo</h2><div id="tg"></div></div><div><h2 data-en="By country">Por país</h2><div id="tp"></div></div></div>
+</div></section>
+<section class="band soft"><div class="in prosa">
+<h2 data-en="About the data">Sobre los datos</h2>
+<p data-en="Only roll-call votes on whole texts are included: those where each MEP’s vote is recorded. Each MEP appears in the group they belonged to on the day of the vote. MEPs who were not yet, or no longer, members do not appear.">Solo se incluyen las votaciones nominales de textos completos, en las que consta el voto de cada eurodiputado. Cada persona aparece en el grupo al que pertenecía el día de la votación; quien aún no era o ya no era eurodiputado no aparece.</p>
+<p data-en="For 1979 to 1994 the source does not reliably identify what each vote was about, so those votes are shown by date and number only. Before 1984 Spain was not yet a member.">De 1979 a 1994 la fuente no permite identificar con seguridad el asunto de cada votación, así que se muestran por fecha y número. España entró en 1986.</p>
+<p data-en="Sources: Simon Hix, Abdul Noury and Gérard Roland (1979-2004, non-commercial use only, with citation); VoteWatch Europe (2004-2019, CC BY 4.0); HowTheyVote.eu (since 2019, ODbL); European Parliament open data.">Fuentes: Simon Hix, Abdul Noury y Gérard Roland (1979-2004, solo usos sin ánimo de lucro y con cita); VoteWatch Europe (2004-2019, CC BY 4.0); HowTheyVote.eu (desde 2019, ODbL); datos abiertos del Parlamento Europeo.</p>
+</div></section>
+</main>
+<footer class="pie"><div class="in"><div><p data-en="Independent website, not affiliated with the European Parliament.">Página independiente, sin relación con el Parlamento Europeo.</p><p style="margin-top:6px" data-en="Updated automatically from external sources; it may contain errors.">Se actualiza automáticamente desde fuentes externas y puede contener errores.</p></div><div><b data-en="Contact">Contacto</b><p><a href="mailto:comovotanloseurodiputados@gmail.com">comovotanloseurodiputados@gmail.com</a></p></div></div></footer>
+<script src="js/todos.js"></script>
+</body></html>

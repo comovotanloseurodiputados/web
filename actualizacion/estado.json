@@ -1,0 +1,251 @@
+{
+ "comprobado": "2026-12-11",
+ "escanos": 61,
+ "howtheyvote": "2026-12-05T00:00:00+00:00",
+ "eurodiputados": {
+  "122978": {
+   "nombre": "Alicia Homs Ginel",
+   "grupo": "S&D"
+  },
+  "125027": {
+   "nombre": "Esteban González Pons",
+   "grupo": "PPE"
+  },
+  "125042": {
+   "nombre": "Javi López",
+   "grupo": "S&D"
+  },
+  "125046": {
+   "nombre": "Jonás Fernández",
+   "grupo": "S&D"
+  },
+  "125052": {
+   "nombre": "Juan Carlos Girauta Vidal",
+   "grupo": "PfE"
+  },
+  "125204": {
+   "nombre": "Borja Giménez Larraz",
+   "grupo": "PPE"
+  },
+  "197606": {
+   "nombre": "Javier Zarzalejos",
+   "grupo": "PPE"
+  },
+  "197621": {
+   "nombre": "Juan Ignacio Zoido Álvarez",
+   "grupo": "PPE"
+  },
+  "197679": {
+   "nombre": "Isabel Benjumea Benjumea",
+   "grupo": "PPE"
+  },
+  "197684": {
+   "nombre": "Pernando Barrena Arza",
+   "grupo": "The Left"
+  },
+  "197702": {
+   "nombre": "Lina Gálvez",
+   "grupo": "S&D"
+  },
+  "197711": {
+   "nombre": "Dolors Montserrat",
+   "grupo": "PPE"
+  },
+  "197718": {
+   "nombre": "Nicolás González Casares",
+   "grupo": "S&D"
+  },
+  "197719": {
+   "nombre": "Cristina Maestre",
+   "grupo": "S&D"
+  },
+  "197721": {
+   "nombre": "César Luena",
+   "grupo": "S&D"
+  },
+  "197722": {
+   "nombre": "Nacho Sánchez Amor",
+   "grupo": "S&D"
+  },
+  "197784": {
+   "nombre": "Susana Solís Pérez",
+   "grupo": "PPE"
+  },
+  "197829": {
+   "nombre": "Jorge Buxadé Villalba",
+   "grupo": "PfE"
+  },
+  "197831": {
+   "nombre": "Hermann Tertsch",
+   "grupo": "PfE"
+  },
+  "197832": {
+   "nombre": "Diana Riba i Giner",
+   "grupo": "Verts/ALE"
+  },
+  "202352": {
+   "nombre": "Antoni Comín i Oliveres",
+   "grupo": "NI"
+  },
+  "204400": {
+   "nombre": "Adrián Vázquez Lázara",
+   "grupo": "PPE"
+  },
+  "204413": {
+   "nombre": "Marcos Ros Sempere",
+   "grupo": "S&D"
+  },
+  "204414": {
+   "nombre": "Margarita de la Pisa Carrión",
+   "grupo": "PfE"
+  },
+  "22418": {
+   "nombre": "Esther Herranz García",
+   "grupo": "PPE"
+  },
+  "245770": {
+   "nombre": "Irene Montero",
+   "grupo": "The Left"
+  },
+  "247735": {
+   "nombre": "Laura Ballarín Cereza",
+   "grupo": "S&D"
+  },
+  "24942": {
+   "nombre": "Ana Miranda Paz",
+   "grupo": "Verts/ALE"
+  },
+  "256987": {
+   "nombre": "Oihane Agirregoitia Martínez",
+   "grupo": "Renew"
+  },
+  "256992": {
+   "nombre": "Hana Jalloul Muro",
+   "grupo": "S&D"
+  },
+  "256993": {
+   "nombre": "Leire Pajín",
+   "grupo": "S&D"
+  },
+  "256994": {
+   "nombre": "Idoia Mendia",
+   "grupo": "S&D"
+  },
+  "256997": {
+   "nombre": "Sandra Gómez López",
+   "grupo": "S&D"
+  },
+  "256999": {
+   "nombre": "Rosa Serrano Sierra",
+   "grupo": "S&D"
+  },
+  "257001": {
+   "nombre": "Elena Sancho Murillo",
+   "grupo": "S&D"
+  },
+  "257002": {
+   "nombre": "José Cepeda",
+   "grupo": "S&D"
+  },
+  "257009": {
+   "nombre": "Isabel Serra Sánchez",
+   "grupo": "The Left"
+  },
+  "257012": {
+   "nombre": "Estrella Galán",
+   "grupo": "The Left"
+  },
+  "257015": {
+   "nombre": "Jaume Asens Llodrà",
+   "grupo": "Verts/ALE"
+  },
+  "257016": {
+   "nombre": "Vicent Marzà Ibáñez",
+   "grupo": "Verts/ALE"
+  },
+  "257019": {
+   "nombre": "Alvise Pérez",
+   "grupo": "NI"
+  },
+  "257021": {
+   "nombre": "Diego Solier",
+   "grupo": "ECR"
+  },
+  "257022": {
+   "nombre": "Nora Junco García",
+   "grupo": "ECR"
+  },
+  "257024": {
+   "nombre": "Mireia Borrás Pabón",
+   "grupo": "PfE"
+  },
+  "257027": {
+   "nombre": "Fernando Navarrete Rojas",
+   "grupo": "PPE"
+  },
+  "257029": {
+   "nombre": "Jorge Martín Frías",
+   "grupo": "PfE"
+  },
+  "257030": {
+   "nombre": "Raúl de la Hoz Quintano",
+   "grupo": "PPE"
+  },
+  "257034": {
+   "nombre": "Carmen Crespo Díaz",
+   "grupo": "PPE"
+  },
+  "257035": {
+   "nombre": "Alma Ezcurra Almansa",
+   "grupo": "PPE"
+  },
+  "257039": {
+   "nombre": "Elena Nevado del Campo",
+   "grupo": "PPE"
+  },
+  "257040": {
+   "nombre": "Nicolás Pascual de la Parte",
+   "grupo": "PPE"
+  },
+  "257043": {
+   "nombre": "Maravillas Abadía Jover",
+   "grupo": "PPE"
+  },
+  "28298": {
+   "nombre": "Iratxe García Pérez",
+   "grupo": "S&D"
+  },
+  "28347": {
+   "nombre": "Javier Moreno Sánchez",
+   "grupo": "S&D"
+  },
+  "28390": {
+   "nombre": "Pilar del Castillo Vera",
+   "grupo": "PPE"
+  },
+  "28399": {
+   "nombre": "Antonio López-Istúriz White",
+   "grupo": "PPE"
+  },
+  "28400": {
+   "nombre": "Francisco José Millán Mon",
+   "grupo": "PPE"
+  },
+  "96808": {
+   "nombre": "Pablo Arias Echeverría",
+   "grupo": "PPE"
+  },
+  "96811": {
+   "nombre": "Rosa Estaràs Ferragut",
+   "grupo": "PPE"
+  },
+  "96812": {
+   "nombre": "Juan Fernando López Aguilar",
+   "grupo": "S&D"
+  },
+  "96936": {
+   "nombre": "Gabriel Mato",
+   "grupo": "PPE"
+  }
+ }
+}
