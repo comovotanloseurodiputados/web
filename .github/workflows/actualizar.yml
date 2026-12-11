@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "17 6 * * 1,4"   # lunes y jueves, 6:17 UTC (7:17 u 8:17 en España)
   workflow_dispatch: {}      # botón «Run workflow» para lanzarlo a mano
+  push:
+    branches: [main]
+    paths: ["fotos/**"]      # al subir fotos se publica la lista enseguida
 permissions:
   contents: write
   issues: write
@@ -26,6 +29,8 @@ jobs:
         run: python3 actualizacion/vigilar.py
       - name: Actualizar votaciones, cifras y cargos
         run: python3 actualizacion/actualizar.py
+      - name: Lista de fotos
+        run: python3 actualizacion/fotos.py
       - name: Guardar y publicar
         run: |
           git config user.name "actualizacion-automatica"
