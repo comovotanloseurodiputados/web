@@ -38,7 +38,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue create --title "Revisar: cambios en los eurodiputados ($(date +%d/%m/%Y))" --body-file aviso.md      - name: Avisar si ha fallado
+          gh issue create --title "Revisar: cambios en los eurodiputados ($(date +%d/%m/%Y))" --body-file aviso.md
+      - name: Avisar si ha fallado
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
