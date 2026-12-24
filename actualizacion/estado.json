@@ -1,6 +1,6 @@
 {
- "comprobado": "2026-12-21",
- "escanos": 61,
+ "comprobado": "2026-12-24",
+ "escanos": 59,
  "howtheyvote": "2026-12-19T00:00:00+00:00",
  "eurodiputados": {
   "122978": {
@@ -189,14 +189,6 @@
   },
   "257030": {
    "nombre": "Raúl de la Hoz Quintano",
-   "grupo": "PPE"
-  },
-  "257034": {
-   "nombre": "Carmen Crespo Díaz",
-   "grupo": "PPE"
-  },
-  "257035": {
-   "nombre": "Alma Ezcurra Almansa",
    "grupo": "PPE"
   },
   "257039": {
